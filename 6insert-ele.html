@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+  </style>
+</head>
+<h1 class="heading">
+  Here is an heading
+</h1>
+<body>
+  <div class="div1">
+    <ul>
+      <li>
+        apple
+      </li>
+      <li>mango</li>
+      <li>banana</li>
+      <li>pineapple</li>
+    </ul>
+  </div>
+
+  <p class="para">
+    <br>
+    this is a paragraph<br>
+    And here is another line
+  </p>
+
+
+  <script>
+    let div1=document.querySelector(".heading");
+    console.log(div1.getAttribute("class"));
+    let div2 = document.querySelector(".div1");
+    console.log(div2.getAttribute("class"));
+        console.log(div2.innerText);
+    let div3= document.querySelector(".para");
+    console.log(div3.getAttribute("class"));
+
+    div1.style.height="50px";
+    div1.style.width="350px";
+    div1.style.backgroundColor="yellow";
+
+    div2.style.height="110px";
+    div2.style.width="150px";
+    div2.style.backgroundColor="lightBlue";
+
+
+    div3.style.width="200px";
+    div3.style.backgroundColor="lightGreen";
+    div3.style.paddingLeft="4px";
+    
+    let newBtn=document.createElement("button");
+    newBtn.innerText="button-1(after)";
+    div1.after(newBtn);
+
+    let newBtn2=document.createElement("button");
+    newBtn2.innerText="button-2(befroe)";
+    div2.before(newBtn2);
+
+    let newBtn3=document.createElement("button");
+    newBtn3.innerText="button-3(prepend)";
+    div3.prepend(newBtn3);
+
+    let newBtn4=document.createElement("button");
+    newBtn4.innerText="button-4(append)";
+    div3.append(newBtn4);
+
+    let newHeading = document.createElement("h1");
+    newHeading.innerHTML="<i>hi, it is new heading</i>";
+    document.querySelector("body").prepend(newHeading);
+
+    div2.remove();
+    div1.remove();
+    div3.remove();
+  </script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+  <p>
+    we write our body tag after finishing body tag to access data in our code, if we write it in head it will be non-accessable
+    <br>
+    1. Select with ID
+    <br>
+    we can give individual if to any element in our code
+    <br>
+    SYNTEX: let heading = document.getElementById("element-name");  //h1(heading)
+    <br>
+    console.log(heading);
+    <br>
+    it will print heading
+    <br>
+    we can access element by id name also by using #ID-Name
+
+    <br>
+    <br>
+    2. Seletcting with class<br>
+    SYNTEX: document.getElementsByClassName('my-Class');  // it will have elements insted of element because it is for multipel elements.
+    <br>
+    ID is unique for every elemtnt, but in case we have similar structure for more elements we can use class for them.
+    <br>
+    <br>
+    3. Tag name
+    <br>
+    SYNTEX: document.getElementsByTagName("p");
+    <br>
+    it is use if we want to access all the h1 tag or another tag.
+
+    <br>
+    <br>
+    4. Query Selector("myId/my-Class/tag")
+    <br>
+    SYNTEX: document.querySelector("myId/my-Class/tag");  // we can access any of it in this
+    <br>
+    //return first element
+    <br>
+    SYNTEX: document.querySelectorAll("myId/my-Class/tag");  / gives all elements
+    //return a nodeList
+
+    <br>
+    <br>
+    Parent chile relation
+    <br>
+    there is parent child relationship in object and tags
+    <br>
+    ex:
+    <br>
+    body tag is a parent element of div and script tag
+    <br>
+    then div have have its own children and it is the parent of img h1 p and div tag.
+    <br>
+    we write console.dir(document.body.firstChild);   //for printing the tag of the child element of the parent node body.
+    <br>
+    //result of this is #text because we have text in this html file inside body element first.
+
+    Nodes inside tree of DOM
+    <br>
+    1.Text Nodes
+    <br>
+    2.Comments Nodes
+    <br>
+    3. Elements Nodes
+
+    <br>
+    we will be working on elements nodes but we also have text and comments node which we will not use much
+    <br>
+
+
+    <br>
+    <br>
+
+    DOM MAINPULATION
+    <br>
+    a. tagName: element.tagName;  // it will give the name of tag of the element
+    <br>
+    b. innerText: 
+    it return text content of the element and all its children.
+    <br>
+    it change every property in your html
+    <br>
+    ex: if we see innertext of div element we will get comtent inside its element and content of its child elements
+    <br>
+     c. innerHTML
+     <br>
+     it print all the string long with inner html tags
+     <br>
+      d. textContent: return textual content even for hidden element 
+    <br>
+    it work like textContent but also work for hidden elements, like if some element have visuality: hidden
+    <br>
+    
+
+
+    <br>
+    <br>
+    <br>
+    HOME WORK PROBLEMS 
+    <BR>
+      read about:
+      <br>
+      1. first child, last child and body children
+      <br>
+      2. write about Text, Comment and Element node in your notes.
+      <br>
+      3. read some documentation to become a better coder and a good developer
+
+  </p>
+  <div>
+    hi
+  </div>
+</body>
+</html>

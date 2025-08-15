@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="0dom.css">
+</head>
+<body>
+  <button class="example">
+    example button
+  </button>
+  <br>
+  <button class="example">
+    another eg
+  </button>
+  <p class="p">
+    <button id="hi">
+      done
+    </button>
+    <br>
+    WINDOW OBJECTS
+    <br>
+    window is an object created by our browser not javascript
+    <br>
+    we can also print our window 
+    <br>
+    document is an object inside our window object
+    <br>
+    if we print "window.document" it will print everything on ouw web page.
+    <br>
+    if we want to see properties of object:
+    <br>
+    we can do: console.dir(window.document);  // it wil show every property in your code
+    <br>
+    console.log(); // it print everything as an element or message, it display everything as a message
+    <br>
+    console.dir(); // it is an diffrent property that print property of methods.
+    <br>
+    if we want to access body in document we will do console.dir(document.body);
+    <br>
+    if you do console.log();  // it will print html code
+    <br>
+    in "console.dir(document.body);"  you will we an option called first-child. in this you will find every tag and code of you html
+    <br>
+    document object is really useful for making change in your website in realtime, or you can say dynamic changes
+    <br>
+    for ex: it you want to change background you can access it by:-
+    <br>
+    document.body.style.background = "any-color";
+    <br>
+    this is the main use of DOM to do dynamic changes or dynamic manipulation.
+    <br>
+    <br>
+    IMPORTENT POINT
+    <br>
+    we write js at the end of our body because if we write in staring it will not be accessable in whole code and we can make changes in our whole code because it will not recognise it
+    <br>
+
+
+
+    <br>
+    <br>
+    Understanding DOM-manipulation better better
+    <br>
+    first we have tree which is also known as parent-child tree 
+    <br>
+    <br>
+    WHAT IS DOM?
+    <br>
+    1. WINDOWS
+    top of the tree we have window which is a global object so dont write it generaly code understand it automaticly
+    <br>
+    <br>
+
+    2. DOCUMENTS
+    <br>
+    second we have document which is the child element of window, document consist of three things
+    <br>
+    a. Id
+    <br>
+    id are unique for every tags.
+    <br>
+    b. Classes
+    <br>
+    class can be given to many Tags.
+    <br>
+    c. Tags
+    <br>
+    tags are the type of text of code we write.
+    <br>
+    <br>
+    3. HTML
+    <br>
+    here we have our html code which is the child elemtnt of document
+    <br>
+    it consist of tow elements which are body and head which are the child element of html and html is the parent element of html
+    <br>
+    a. HEAD
+    <br>
+     it consisr of 4 tags like META , META , TITLE , and LINKS.
+    <br>
+    b. body
+    <br>
+    it have its own child elements like DIV and SCRIPT.
+    <br>
+    i: DIV
+    <br>
+    div can also have its child elemetns like img, h1, p, div (all of these are tags).
+    <br>
+    <br>
+    DOM MANIPULATION 
+    <br>
+    <br>
+    there are few methords for dom manipulation through which you can make changes in your code or or optimize it.
+    <br>
+    here are are some main methods:
+    <br>
+    1. Select with ID
+    <br>
+    document.getElementById("myID");
+    <br>
+    we get nul if if dont exist
+    <br>
+    you can select id name, find it and after that you can make changes in it.
+    <br>
+    ID are unique for every tag
+    <br>
+    2. Select with class
+    <br>
+    document.getElementByClassName("class name");  // IT WILL RETURN HTML CODE IN FORM OF AN ARRAY
+    <br>
+    if class dont exist we get empty html collection
+    <br>
+    you can search by class name and make changes
+    <br>
+    3. Select by Tags
+    <br>
+    document.getElementByClassName("tag");
+    <br>
+    You can select the same elemtns which have same tags and make changes in them
+    <br>
+    4. Query Selecter
+    <br>
+    it is the most effective way to select and make changes, it work in Id, classes and tags
+    <br>
+    SYNTEX: document.QuerySelector("id, class or tag");
+    <br>
+    // or you want to select all you can perform following statement
+    <br>
+    SYNTEX: document.QuerySelectorAll("id, class or name");
+    <br>
+    <br>
+    PROPERTIES
+    <br>
+
+    1. tagName: return tag for element node.
+    <br>
+    2. innerText: return the text content of the element and all its children.
+    <br>
+    3. innerHTML: return the plan text and HTML content in the elemetns.
+    <br>
+    4. textContent: return text content even the hidden element.
+    <br>
+    <br>
+    
+
+
+  </p>
+
+
+
+  <script>
+    window.console.log("hellow world");
+
+    console.log(window);
+    window.document;
+    console.dir(window);
+    console.dir(window.document);
+    console.log(window.document);
+
+    console.log("if we want to access body in document we will do console.dir(document.body);");
+
+    console.log("it you want to access class you have to star with . and if id you have to write name by #");
+    
+    let firstEL = document.querySelector("#hi")
+    console.log(firstEL);
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+.example{
+  background-color: rgb(11, 30, 237);
+  color: white;
+  border: 1px solid;
+  box-shadow: 8px 8px 2px black;
+  margin-bottom: 5px;
+}
+.example:hover{
+  background-color: blue;
+  padding: 5px 10px 5px 10px;
+  box-shadow: 3px 3px 2px black;
+}
+.example:active{
+  transform: translate3d(5px, 5px, 5px);
+}
+#hi{
+  background-color: rgb(11, 30, 237);
+  color: white;
+  border: 1px solid;
+  box-shadow: 8px 8px 2px black;
+  margin-bottom: 5px;
+}
+#hi:hover{
+  background-color: blue;
+  padding: 5px 10px 5px 10px;
+  box-shadow: 3px 3px 2px black;
+}
+#hi:active{
+  transform: translate3d(5px, 5px, 5px);
+}
+.p{
+  font-size:large;
+}

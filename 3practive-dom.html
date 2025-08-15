@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+    .box{
+      height: 100px;
+      width: 100px;
+      border:1px solid;
+      border-color: black;
+      margin-bottom: 5px;
+      text-align: center;
+      background-color: aqua;
+
+    }
+  </style>
+</head>
+<body>
+  <h2>Hellow javaScript</h2>
+  <button onclick="lol()">
+    want to change the heading?
+  </button>
+
+  <div class="box">
+    first div
+  </div>
+  <div class="box">
+    second div
+  </div>
+  <div class="box">
+    third div
+  </div>
+
+
+  <p>
+    que1. crete h2 heading element with text- "Hello javaScript". Append "from apna collage students " to this text useing js
+    <br>
+    <br>
+    que2. Create 3 divs with common class name - "box". Access them and add some unique texts to each of them 
+    <br>
+    <br>
+
+    to access this element we should know tag, if or class of the element
+    <br>
+
+    ans1. first i access h2 then i change property of h2 by innerText
+  </p>
+  <script>
+    let h2 = document.querySelector("h2");
+    console.dir(h2);
+    let box= document.querySelectorAll(".box");
+    console.log(box);
+    box[0].innerText+= " hi";
+    box[1].innerText+= " hello";
+    box[2].innerText+= " whats up";
+    function lol(){
+      let head=prompt("what is the heading you want",document.body.childNodes[1].innerText);
+      document.body.childNodes[1].innerText=head;
+    }
+
+  </script>
+</body>
+</html>

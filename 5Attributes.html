@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>Document</title>
+  <style>
+   #id2{
+      height:100px;
+      width: 100px;
+      background-color: lightblue;
+      border: 1px black solid;
+
+    }
+  </style>
+</head>
+<body>
+  <div id="id1">
+    button-id1
+  </div>
+  <p class="para">this is a paragraph</p>  
+
+  <script>
+    let div= document.querySelector(".para");
+    console.log(div);
+    let div2= document.querySelector("#id1");
+    console.log(div2);
+    let atr=div.getAttribute("class");
+    console.log(atr);
+    let atr2 = div2.getAttribute("id");
+    console.log(atr2);
+    let set1 = div.setAttribute("class","para2");
+    console.log(div.getAttribute("class"));
+    let set2 = div2.setAttribute("id","id2");
+    console.log(div2.getAttribute("id"));
+    let div3 = document.querySelector("#id2");
+    div3.style.backgroundColor="yellow";
+    div3.style.color="green";
+    div3.style.height="110px";
+    div3.style.width="150px";
+    div3.style.paddingLeft="5px";
+    div3.style.fontSize="20px";
+    div3.innerText="i wrote it with style attribute and innerText";
+    console.log('visibility property: div.style.visibility="hidden";');
+  </script>
+</body>
+</html>

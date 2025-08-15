@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    .yo{
+      background-color: aqua;
+      margin-bottom: 5px;
+      height: 100px;
+      width: 100px;
+      border:1px black solid;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<h2>
+  hellow javascript
+</h2>
+<button onclick="heading()">
+  change heading
+</button>
+<div class="yo">
+  no 1
+</div>
+<div class="yo">
+  no 2
+</div>
+<div class="yo">
+  no 3
+</div>
+
+
+<script>
+  function heading(){
+    let head1= document.querySelector("h2");
+    head1.innerText=prompt("enter the heading",head1.innerText);
+  }
+
+
+  let divs=document.querySelectorAll(".yo");
+  console.log(divs);
+      idx = 1;
+  for(let div of divs){
+    div.innerText=`unique value for this div is ${idx}`;
+    idx++;
+  }
+
+</script>
+</body>
+</html>
